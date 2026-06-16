@@ -1,3 +1,4 @@
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
@@ -14,7 +15,7 @@ public class INTERFACE extends javax.swing.JFrame {
     public boolean num2 = false;
     public int Valor1 = 0;
     public int Valor2 = 0;
-    /**
+    
     public INTERFACE() {
         initComponents();
     }
@@ -113,9 +114,9 @@ public class INTERFACE extends javax.swing.JFrame {
             .addGroup(layout.createSequentialGroup()
                 .addContainerGap()
                 .addComponent(jLabel2)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGap(2, 2, 2)
                 .addComponent(txtValor1, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(btnDividir, javax.swing.GroupLayout.PREFERRED_SIZE, 71, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnMultiplicar, javax.swing.GroupLayout.PREFERRED_SIZE, 71, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -150,11 +151,11 @@ public class INTERFACE extends javax.swing.JFrame {
         }
         if(Opr == "dividir"){
 
-            
+           resultado = Valor1 / Valor2; 
         }
 
         else if(Opr == "subtrair"){
-            
+             resultado = Valor1 - Valor2; 
         }
         txtValor1.setText(Integer.toString(resultado));
     }//GEN-LAST:event_btnCalcularActionPerformed
