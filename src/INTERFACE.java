@@ -83,7 +83,7 @@ public class INTERFACE extends javax.swing.JFrame {
         txtValor1.setFont(new java.awt.Font("DialogInput", 0, 40)); // NOI18N
 
         jLabel2.setFont(new java.awt.Font("Comic Sans MS", 2, 18)); // NOI18N
-        jLabel2.setText("CALCULAFORA MINIMALISTA");
+        jLabel2.setText("CALCULADORA MINIMALISTA");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
